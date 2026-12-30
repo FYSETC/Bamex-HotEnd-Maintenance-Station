@@ -1,4 +1,4 @@
-# Bamex HotEnd-Maintenance-Station
+# Bamex-HotEnd-Maintenance-Station
 
 > 语言 / Language：**简体中文** | [English](README_EN.md)
 
